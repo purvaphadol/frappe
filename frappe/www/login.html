@@ -59,9 +59,20 @@
 {{ include_style('login.bundle.css') }}
 {% endblock %}
 
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+<!-- {% macro logo_section() %}
+<div class="page-card-head">
+	<img class="app-logo" src="{{ logo }}">
+	<h4>{{ _('Login to {0}').format(app_name or _("Frappe")) }}</h4>
+</div>
+{% endmacro %} -->
+
 {% macro logo_section() %}
 <div class="page-card-head">
 	<img class="app-logo" src="{{ logo }}">
+	<p class="welcome-back-text">Welcome Back</p>
 	<h4>{{ _('Login to {0}').format(app_name or _("Frappe")) }}</h4>
 </div>
 {% endmacro %}
